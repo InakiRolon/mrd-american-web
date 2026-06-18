@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MRD American — Ropa Importada y Original | Campana · Zárate</title>
+<meta name="description" content="MRD American: ropa importada y original en Campana y Zárate. Camperas, snow clothing, hoodies y pantalones. 30% OFF en efectivo, hasta 3 cuotas y envíos a todo el país.">
+<meta property="og:title" content="MRD American — Ropa Importada y Original">
+<meta property="og:description" content="Ropa importada y original 🇺🇸 · +3 años en el rubro · Envíos a todo el país. Campana · Zárate.">
+<meta property="og:image" content="assets/logo-mrd.png">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="assets/logo-mrd.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0B1F3A;
+    --navy-2:#081830;
+    --navy-3:#050F22;
+    --navy-card:#0F2747;
+    --gold:#E6B23A;
+    --gold-2:#F2C75A;
+    --gold-deep:#C8932A;
+    --white:#FFFFFF;
+    --ink:#EAF0F9;
+    --muted:#9AAAC4;
+    --muted-2:#6E80A0;
+    --line:rgba(230,178,58,.18);
+    --line-soft:rgba(255,255,255,.08);
+    --green:#37C871;
+    --radius:18px;
+    --shadow:0 24px 60px -20px rgba(0,0,0,.6);
+    --maxw:1200px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    background:var(--navy);
+    color:var(--ink);
+    line-height:1.6;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--gold);color:var(--navy-3)}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  h1,h2,h3,.display{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:.5px;line-height:.98;text-transform:uppercase}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  .gold{color:var(--gold)}
+  .section{padding:96px 0;position:relative}
+  /* custom scrollbar */
+  ::-webkit-scrollbar{width:11px}
+  ::-webkit-scrollbar-track{background:var(--navy-3)}
+  ::-webkit-scrollbar-thumb{background:linear-gradient(var(--gold-deep),var(--gold));border-radius:10px;border:2px solid var(--navy-3)}
+
+  /* ===== Announcement marquee ===== */
+  .topbar{background:linear-gradient(90deg,var(--gold-deep),var(--gold),var(--gold-2),var(--gold));color:var(--navy-3);overflow:hidden;font-weight:800;font-size:.82rem;letter-spacing:.6px;text-transform:uppercase;border-bottom:1px solid rgba(0,0,0,.15)}
+  .marquee{display:flex;gap:0;white-space:nowrap;animation:slide 28s linear infinite;padding:9px 0;will-change:transform}
+  .marquee span{padding:0 26px;position:relative}
+  .marquee span::after{content:"●";position:absolute;right:-4px;opacity:.45;font-size:.6em;top:50%;transform:translateY(-50%)}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ===== Nav ===== */
+  header.nav{position:sticky;top:0;z-index:100;transition:.35s}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:var(--maxw);margin:0 auto;transition:.35s}
+  header.nav.scrolled{background:rgba(8,24,48,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+  header.nav.scrolled .nav-inner{padding:9px 24px}
+  .brand{display:flex;align-items:center;gap:12px;font-family:'Anton';font-size:1.35rem;letter-spacing:1px}
+  .brand img{height:46px;width:auto;transition:.35s;filter:drop-shadow(0 4px 10px rgba(0,0,0,.4))}
+  header.nav.scrolled .brand img{height:38px}
+  .brand b{color:var(--white)}
+  .nav-links{display:flex;align-items:center;gap:30px}
+  .nav-links a{font-size:.83rem;font-weight:600;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);transition:.25s;position:relative}
+  .nav-links a:hover{color:var(--white)}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--gold);transition:.3s}
+  .nav-links a:hover::after{width:100%}
+  .btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:.86rem;letter-spacing:.4px;padding:12px 22px;border-radius:999px;cursor:pointer;border:0;transition:.28s;text-transform:uppercase;white-space:nowrap}
+  .btn-gold{background:linear-gradient(135deg,var(--gold-2),var(--gold-deep));color:var(--navy-3);box-shadow:0 10px 24px -8px rgba(230,178,58,.6)}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 30px -8px rgba(230,178,58,.75)}
+  .btn-wa{background:#25D366;color:#04361a;box-shadow:0 10px 24px -10px rgba(37,211,102,.7)}
+  .btn-wa:hover{transform:translateY(-2px);filter:brightness(1.05)}
+  .btn-ghost{background:rgba(255,255,255,.06);color:var(--white);border:1px solid var(--line-soft)}
+  .btn-ghost:hover{background:rgba(255,255,255,.12);border-color:var(--gold)}
+  .nav-toggle{display:none;background:none;border:0;color:var(--white);font-size:1.6rem;cursor:pointer}
+
+  /* ===== Hero ===== */
+  .hero{position:relative;padding:70px 0 90px;background:
+     radial-gradient(900px 500px at 85% -5%,rgba(230,178,58,.16),transparent 60%),
+     radial-gradient(700px 500px at 0% 30%,rgba(20,55,110,.5),transparent 60%),
+     linear-gradient(180deg,var(--navy),var(--navy-2))}
+  .hero::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M0 39.5H40M39.5 0V40' stroke='%23ffffff' stroke-opacity='.03'/%3E%3C/svg%3E");pointer-events:none}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center;position:relative;z-index:2}
+  .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:.78rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);background:rgba(230,178,58,.1);border:1px solid var(--line);padding:7px 16px;border-radius:999px;margin-bottom:24px}
+  .hero h1{font-size:clamp(3rem,7vw,5.6rem);color:var(--white)}
+  .hero h1 .out{-webkit-text-stroke:2px var(--gold);color:transparent;display:block}
+  .hero .lead{font-size:1.18rem;color:var(--muted);max-width:480px;margin:22px 0 14px}
+  .hero .sub{display:flex;flex-wrap:wrap;gap:18px;margin:10px 0 30px;font-size:.92rem;color:var(--ink)}
+  .hero .sub b{color:var(--gold)}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+  .trust{display:flex;gap:26px;margin-top:34px;flex-wrap:wrap}
+  .trust div{font-size:.8rem;color:var(--muted);display:flex;align-items:center;gap:8px}
+  .trust b{color:var(--white);font-family:'Anton';font-size:1.2rem;letter-spacing:.5px}
+
+  /* ===== IG profile card ===== */
+  .ig-card{background:linear-gradient(170deg,var(--navy-card),var(--navy-2));border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .ig-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold-deep),var(--gold-2),var(--gold-deep))}
+  .ig-top{display:flex;align-items:center;gap:20px}
+  .ig-ring{position:relative;flex-shrink:0;width:92px;height:92px;border-radius:50%;padding:3px;background:conic-gradient(from 0deg,var(--gold),#f9d976,var(--gold-deep),var(--gold),#f9d976,var(--gold-deep),var(--gold));animation:spin 6s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .ig-ring img{width:100%;height:100%;border-radius:50%;border:3px solid var(--navy-card);object-fit:cover;background:var(--navy-3)}
+  .ig-stats{display:flex;gap:8px;flex:1;text-align:center}
+  .ig-stats div{flex:1}
+  .ig-stats b{display:block;font-family:'Anton';font-size:1.35rem;color:var(--white);line-height:1}
+  .ig-stats span{font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+  .ig-name{display:flex;align-items:center;gap:8px;margin-top:20px;font-weight:800;font-size:1.05rem;color:var(--white)}
+  .verified{width:19px;height:19px;flex-shrink:0}
+  .ig-handle{color:var(--gold);font-size:.9rem;font-weight:600;margin-top:2px;display:inline-block}
+  .ig-cat{font-size:.82rem;color:var(--muted-2);margin-top:6px;text-transform:uppercase;letter-spacing:.5px}
+  .ig-bio{font-size:.92rem;color:var(--ink);margin-top:12px;white-space:pre-line}
+  .ig-actions{display:flex;gap:10px;margin-top:18px}
+  .ig-actions a{flex:1;text-align:center;font-size:.8rem;font-weight:700;padding:10px;border-radius:11px;text-transform:uppercase;letter-spacing:.4px;transition:.25s}
+  .ig-actions .a1{background:var(--gold);color:var(--navy-3)}
+  .ig-actions .a1:hover{background:var(--gold-2)}
+  .ig-actions .a2{background:rgba(255,255,255,.08);color:var(--white);border:1px solid var(--line-soft)}
+  .ig-actions .a2:hover{background:rgba(255,255,255,.14)}
+  .ig-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:18px}
+  .ig-mini a{aspect-ratio:1;overflow:hidden;border-radius:8px;position:relative}
+  .ig-mini img{width:100%;height:100%;object-fit:cover;transition:.4s}
+  .ig-mini a:hover img{transform:scale(1.12)}
+
+  /* ===== Benefits strip ===== */
+  .benefits{background:var(--navy-3);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .benefits .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;padding-top:34px;padding-bottom:34px}
+  .benefit{display:flex;align-items:center;gap:14px}
+  .benefit .ic{width:46px;height:46px;flex-shrink:0;border-radius:12px;background:rgba(230,178,58,.12);border:1px solid var(--line);display:grid;place-items:center;color:var(--gold)}
+  .benefit b{display:block;color:var(--white);font-size:.95rem;font-weight:700;line-height:1.2}
+  .benefit span{font-size:.78rem;color:var(--muted)}
+
+  /* ===== Section headers ===== */
+  .head{margin-bottom:48px;max-width:640px}
+  .head .kick{font-size:.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:12px}
+  .head h2{font-size:clamp(2rem,4.5vw,3.2rem);color:var(--white)}
+  .head p{color:var(--muted);margin-top:14px;font-size:1.02rem}
+  .center{margin-left:auto;margin-right:auto;text-align:center}
+
+  /* ===== Categorías ===== */
+  .cats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .cat{position:relative;aspect-ratio:3/4;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line-soft);display:flex;align-items:flex-end;isolation:isolate}
+  .cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:.6s}
+  .cat::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,15,34,.1),rgba(5,15,34,.92))}
+  .cat:hover img{transform:scale(1.08)}
+  .cat .cc{padding:22px;width:100%}
+  .cat h3{font-size:1.25rem;color:var(--white)}
+  .cat span{font-size:.78rem;color:var(--gold);font-weight:700;letter-spacing:.5px;display:inline-flex;align-items:center;gap:6px;margin-top:4px;text-transform:uppercase}
+
+  /* ===== Productos ===== */
+  .prods{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .prod{background:var(--navy-card);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+  .prod:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 24px 50px -24px rgba(0,0,0,.7)}
+  .prod-img{position:relative;aspect-ratio:1;background:#000;overflow:hidden}
+  .prod-img img{width:100%;height:100%;object-fit:cover;transition:.5s}
+  .prod:hover .prod-img img{transform:scale(1.06)}
+  .badge{position:absolute;top:12px;font-size:.66rem;font-weight:800;letter-spacing:.6px;padding:5px 10px;border-radius:999px;text-transform:uppercase}
+  .badge-off{left:12px;background:var(--gold);color:var(--navy-3)}
+  .badge-stock{right:12px;background:rgba(55,200,113,.18);color:var(--green);border:1px solid rgba(55,200,113,.4)}
+  .badge-out{right:12px;background:rgba(255,255,255,.1);color:var(--muted);border:1px solid var(--line-soft)}
+  .prod-body{padding:16px 16px 18px;display:flex;flex-direction:column;flex:1}
+  .prod h3{font-family:'Inter';font-weight:700;text-transform:none;font-size:.98rem;letter-spacing:0;color:var(--white);line-height:1.3}
+  .prod .price{margin-top:10px;display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
+  .prod .now{font-family:'Anton';font-size:1.45rem;color:var(--white)}
+  .prod .was{font-size:.85rem;color:var(--muted-2);text-decoration:line-through}
+  .prod .cash{font-size:.76rem;color:var(--gold);margin-top:4px;font-weight:600}
+  .prod .buy{margin-top:14px}
+  .prod .buy a{display:block;text-align:center;padding:11px;border-radius:11px;font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:.4px;transition:.25s}
+  .buy .av{background:var(--gold);color:var(--navy-3)}
+  .buy .av:hover{background:var(--gold-2)}
+  .buy .ag{background:rgba(255,255,255,.06);color:var(--muted);border:1px solid var(--line-soft)}
+  .buy .ag:hover{background:rgba(255,255,255,.1);color:var(--white)}
+  .prods-cta{text-align:center;margin-top:46px}
+
+  /* ===== Galería ===== */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:14px}
+  .gitem{overflow:hidden;border-radius:14px;position:relative;border:1px solid var(--line-soft)}
+  .gitem.tall{grid-row:span 2}
+  .gitem img{width:100%;height:100%;object-fit:cover;transition:.6s}
+  .gitem:hover img{transform:scale(1.1)}
+  .gitem .ov{position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,31,58,.85),transparent 55%);opacity:0;transition:.35s;display:flex;align-items:flex-end;padding:16px;color:var(--white);font-weight:600;font-size:.85rem;gap:8px}
+  .gitem:hover .ov{opacity:1}
+
+  /* ===== Sobre / Local ===== */
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+  .about-imgs{position:relative}
+  .about-imgs .main{border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);width:100%;aspect-ratio:4/5;object-fit:cover}
+  .about-imgs .press{position:absolute;right:-14px;bottom:-22px;width:46%;border-radius:14px;border:3px solid var(--navy);box-shadow:var(--shadow);aspect-ratio:9/13;object-fit:cover}
+  .press-tag{position:absolute;left:-12px;top:22px;background:var(--gold);color:var(--navy-3);font-weight:800;font-size:.72rem;letter-spacing:.5px;padding:8px 14px;border-radius:10px;text-transform:uppercase;box-shadow:var(--shadow)}
+  .about h2{font-size:clamp(2rem,4.5vw,3rem);color:var(--white)}
+  .about p{color:var(--muted);margin-top:16px}
+  .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .pill{background:rgba(230,178,58,.1);border:1px solid var(--line);color:var(--gold-2);font-size:.8rem;font-weight:600;padding:8px 15px;border-radius:999px}
+
+  /* ===== Métricas ===== */
+  .metrics{background:var(--navy-3);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .metrics .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+  .metric{text-align:center}
+  .metric b{font-family:'Anton';font-size:clamp(2.4rem,5vw,3.6rem);color:var(--gold);display:block;line-height:1}
+  .metric span{color:var(--muted);font-size:.85rem;text-transform:uppercase;letter-spacing:1px;margin-top:8px;display:block}
+
+  /* ===== Contacto / Local ===== */
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:46px}
+  .contact-info .row{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--line-soft)}
+  .contact-info .row .ic{width:44px;height:44px;flex-shrink:0;border-radius:12px;background:rgba(230,178,58,.1);border:1px solid var(--line);display:grid;place-items:center;color:var(--gold)}
+  .contact-info .row b{color:var(--white);display:block;font-size:.95rem}
+  .contact-info .row span{color:var(--muted);font-size:.9rem}
+  .contact-info .row a{color:var(--gold)}
+  .socials{display:flex;gap:12px;margin-top:24px}
+  .socials a{width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid var(--line-soft);display:grid;place-items:center;color:var(--white);transition:.28s}
+  .socials a:hover{background:var(--gold);color:var(--navy-3);transform:translateY(-3px)}
+  .form{background:var(--navy-card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}
+  .form h3{font-family:'Inter';font-weight:800;text-transform:none;color:var(--white);font-size:1.3rem}
+  .form p{color:var(--muted);font-size:.9rem;margin:6px 0 20px}
+  .field{margin-bottom:15px}
+  .field label{display:block;font-size:.78rem;font-weight:600;color:var(--muted);margin-bottom:7px;text-transform:uppercase;letter-spacing:.5px}
+  .field input,.field textarea{width:100%;background:var(--navy-3);border:1px solid var(--line-soft);border-radius:11px;padding:13px 15px;color:var(--white);font-family:inherit;font-size:.95rem;transition:.25s}
+  .field input:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(230,178,58,.15)}
+  .field textarea{resize:vertical;min-height:96px}
+  .map{margin-top:26px;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);height:230px;filter:grayscale(.3) contrast(1.05);background:var(--navy-3) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='%23E6B23A' stroke-opacity='.25' stroke-width='1.5'%3E%3Cpath d='M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z'/%3E%3Ccircle cx='12' cy='10' r='3'/%3E%3C/svg%3E") center/40px no-repeat}
+  .map iframe{width:100%;height:100%;border:0;display:block}
+  .map-link{display:inline-flex;align-items:center;gap:8px;margin-top:14px;color:var(--gold);font-weight:600;font-size:.9rem;transition:.2s}
+  .map-link:hover{color:var(--gold-2);gap:11px}
+
+  /* ===== Footer ===== */
+  footer{background:var(--navy-3);border-top:1px solid var(--line);padding:54px 0 30px}
+  .foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:36px;border-bottom:1px solid var(--line-soft)}
+  .foot .brand img{height:64px;margin-bottom:14px}
+  .foot p{color:var(--muted);font-size:.9rem;max-width:300px}
+  .foot h4{color:var(--white);font-size:.85rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:16px}
+  .foot a{display:block;color:var(--muted);font-size:.9rem;padding:5px 0;transition:.2s}
+  .foot a:hover{color:var(--gold);padding-left:5px}
+  .copy{text-align:center;color:var(--muted-2);font-size:.82rem;padding-top:26px}
+  .copy b{color:var(--gold)}
+
+  /* ===== Reveal anim ===== */
+  .reveal{opacity:0;transform:translateY(34px);transition:.8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal[data-d="1"]{transition-delay:.08s}
+  .reveal[data-d="2"]{transition-delay:.16s}
+  .reveal[data-d="3"]{transition-delay:.24s}
+  .reveal[data-d="4"]{transition-delay:.32s}
+
+  /* ===== Floating WhatsApp ===== */
+  .fab{position:fixed;right:22px;bottom:22px;z-index:90;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px -6px rgba(37,211,102,.6);transition:.3s;animation:pulse 2.6s infinite}
+  .fab:hover{transform:scale(1.08)}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+  /* ===== Responsive ===== */
+  @media(max-width:980px){
+    .hero-grid{grid-template-columns:1fr;gap:40px}
+    .ig-card{max-width:440px;margin:0 auto}
+    .cats,.prods{grid-template-columns:repeat(2,1fr)}
+    .benefits .wrap,.metrics .wrap{grid-template-columns:repeat(2,1fr);gap:26px}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .about,.contact{grid-template-columns:1fr;gap:40px}
+    .about-imgs{max-width:440px;margin:0 auto}
+    .foot{grid-template-columns:1fr 1fr;gap:30px}
+  }
+  @media(max-width:680px){
+    .section{padding:70px 0}
+    .nav-links{position:fixed;inset:0 0 0 auto;width:78%;max-width:320px;flex-direction:column;align-items:flex-start;justify-content:center;gap:26px;background:var(--navy-2);padding:40px;transform:translateX(100%);transition:.4s;border-left:1px solid var(--line);z-index:200}
+    .nav-links.open{transform:none}
+    .nav-links .btn{width:100%;justify-content:center}
+    .nav-toggle{display:block;z-index:201}
+    .prods,.cats{grid-template-columns:1fr 1fr;gap:12px}
+    .foot{grid-template-columns:1fr}
+    .hero .sub{gap:12px}
+    .trust{gap:18px}
+  }
+  @media(max-width:430px){
+    .ig-stats b{font-size:1.1rem}
+    .prod .now{font-size:1.2rem}
+  }
+</style>
+</head>
+<body>
+
+<!-- Announcement -->
+<div class="topbar">
+  <div class="marquee" id="marquee">
+    <span>✈️ Envíos a todo el país</span><span>30% OFF en efectivo o transferencia</span><span>Hasta 3 cuotas sin interés</span><span>🇺🇸 Ropa importada y original</span><span>📍 Campana · Zárate</span>
+    <span>✈️ Envíos a todo el país</span><span>30% OFF en efectivo o transferencia</span><span>Hasta 3 cuotas sin interés</span><span>🇺🇸 Ropa importada y original</span><span>📍 Campana · Zárate</span>
+  </div>
+</div>
+
+<!-- Nav -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#inicio" class="brand"><img src="assets/logo-mrd.png" alt="MRD American"><span><b>MRD</b> American</span></a>
+    <nav class="nav-links" id="navlinks">
+      <a href="#productos">Productos</a>
+      <a href="#categorias">Categorías</a>
+      <a href="#galeria">Galería</a>
+      <a href="#local">El local</a>
+      <a href="https://mrdamerican.me" target="_blank" rel="noopener" class="btn btn-gold">🛒 Tienda online</a>
+    </nav>
+    <button class="nav-toggle" id="toggle" aria-label="Menú">☰</button>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow reveal">🇺🇸 Ropa importada y original · +3 años</span>
+      <h1 class="reveal" data-d="1">MRD <span class="out">American</span></h1>
+      <p class="lead reveal" data-d="2">Las mejores marcas importadas, originales y al mejor precio. Camperas, ropa de nieve, hoodies y pantalones — en Campana, Zárate y a todo el país.</p>
+      <div class="sub reveal" data-d="2">
+        <div>🔥 <b>30% OFF</b> en efectivo</div>
+        <div>💳 Hasta <b>3 cuotas</b> sin interés</div>
+        <div>✈️ <b>Envíos</b> a todo el país</div>
+      </div>
+      <div class="hero-cta reveal" data-d="3">
+        <a href="https://mrdamerican.me" target="_blank" rel="noopener" class="btn btn-gold">🛒 Ver la tienda</a>
+        <a href="#" class="btn btn-wa js-wsp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.523 5.276l-.999 3.648 3.965-1.223zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+      <div class="trust reveal" data-d="4">
+        <div><b>+23.700</b> seguidores en IG</div>
+        <div><b>+3</b> años en el rubro 🥇</div>
+        <div><b>100%</b> original</div>
+      </div>
+    </div>
+
+    <!-- Instagram profile card -->
+    <div class="ig-card reveal" data-d="2">
+      <div class="ig-top">
+        <div class="ig-ring"><img src="assets/instagram/profile.jpg" alt="MRD American Instagram"></div>
+        <div class="ig-stats">
+          <div><b>110</b><span>Posts</span></div>
+          <div><b>23,7K</b><span>Seguidores</span></div>
+          <div><b>2</b><span>Seguidos</span></div>
+        </div>
+      </div>
+      <div class="ig-name">ROPA IMPORTADA MRD 🇺🇸
+        <svg class="verified" viewBox="0 0 24 24" fill="none"><path d="M12 2l2.4 1.8 3-.3 1 2.8 2.6 1.5-.9 2.9.9 2.9-2.6 1.5-1 2.8-3-.3L12 22l-2.4-1.8-3 .3-1-2.8L3 16.5l.9-2.9L3 10.7l2.6-1.5 1-2.8 3 .3L12 2z" fill="#3B9DF8"/><path d="M8.5 12.2l2.2 2.2 4.6-4.8" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <a href="https://instagram.com/mrd_americancampana" target="_blank" rel="noopener" class="ig-handle">@mrd_americancampana</a>
+      <div class="ig-cat">Ropa (marca) · Campana · Zárate</div>
+      <div class="ig-bio">🇺🇸 Ropa importada y original 🇺🇸
++ de 3 años en el rubro 🥇
+✈️ Envíos a todo el país
+📍 25 de Mayo 1008, Campana</div>
+      <div class="ig-actions">
+        <a href="https://instagram.com/mrd_americancampana" target="_blank" rel="noopener" class="a1">Seguir</a>
+        <a href="#" class="a2 js-wsp">Mensaje</a>
+      </div>
+      <div class="ig-mini">
+        <a href="https://instagram.com/mrd_americancampana" target="_blank" rel="noopener"><img src="assets/instagram/post-3.jpg" alt="" loading="lazy"></a>
+        <a href="https://instagram.com/mrd_americancampana" target="_blank" rel="noopener"><img src="assets/instagram/post-1.jpg" alt="" loading="lazy"></a>
+        <a href="https://instagram.com/mrd_americancampana" target="_blank" rel="noopener"><img src="assets/instagram/post-6.jpg" alt="" loading="lazy"></a>
+        <a href="https://instagram.com/mrd_americancampana" target="_blank" rel="noopener"><img src="assets/instagram/post-5.jpg" alt="" loading="lazy"></a>
+        <a href="https://instagram.com/mrd_americancampana" target="_blank" rel="noopener"><img src="assets/instagram/post-4.jpg" alt="" loading="lazy"></a>
+        <a href="https://instagram.com/mrd_americancampana" target="_blank" rel="noopener"><img src="assets/instagram/post-7.jpg" alt="" loading="lazy"></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Benefits -->
+<section class="benefits">
+  <div class="wrap">
+    <div class="benefit reveal">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" stroke-linecap="round"/></svg></div>
+      <div><b>30% OFF</b><span>Efectivo o transferencia</span></div>
+    </div>
+    <div class="benefit reveal" data-d="1">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
+      <div><b>3 cuotas</b><span>Sin interés</span></div>
+    </div>
+    <div class="benefit reveal" data-d="2">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7M5.5 19a2.5 2.5 0 100-5 2.5 2.5 0 000 5zM18.5 19a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"/></svg></div>
+      <div><b>Envíos al país</b><span>A todas las provincias</span></div>
+    </div>
+    <div class="benefit reveal" data-d="3">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4M12 2a10 10 0 100 20 10 10 0 000-20z" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div><b>100% original</b><span>Importado y garantizado</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Categorías -->
+<section class="section" id="categorias">
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="kick">Encontrá tu estilo</span>
+      <h2>Categorías</h2>
+      <p>Todo importado, original y listo para el invierno. Explorá por categoría en nuestra tienda online.</p>
+    </div>
+    <div class="cats">
+      <a class="cat reveal" href="https://mrdamerican.me" target="_blank" rel="noopener"><img src="assets/productos/pantalon-camuflado-de-nieve-talle-l.webp" alt="Snow clothing" loading="lazy"><div class="cc"><h3>Snow Clothing</h3><span>Ver productos →</span></div></a>
+      <a class="cat reveal" data-d="1" href="https://mrdamerican.me" target="_blank" rel="noopener"><img src="assets/productos/campera-guess-s.webp" alt="Hoodies y jackets" loading="lazy"><div class="cc"><h3>Hoodies & Jackets</h3><span>Ver productos →</span></div></a>
+      <a class="cat reveal" data-d="2" href="https://mrdamerican.me" target="_blank" rel="noopener"><img src="assets/productos/campera-le-coq-sportif.webp" alt="Polars" loading="lazy"><div class="cc"><h3>Polars</h3><span>Ver productos →</span></div></a>
+      <a class="cat reveal" data-d="3" href="https://mrdamerican.me" target="_blank" rel="noopener"><img src="assets/productos/pantalon-reebok-impermeable.webp" alt="Pantalones" loading="lazy"><div class="cc"><h3>Pants</h3><span>Ver productos →</span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- Productos -->
+<section class="section" id="productos" style="padding-top:0">
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="kick">Lo último que llegó</span>
+      <h2>Productos destacados</h2>
+      <p>Precios reales de nuestra tienda. <b class="gold">30% OFF</b> pagando en efectivo o transferencia.</p>
+    </div>
+    <div class="prods" id="prods"></div>
+    <div class="prods-cta reveal">
+      <a href="https://mrdamerican.me" target="_blank" rel="noopener" class="btn btn-gold">🛒 Ver toda la tienda online</a>
+    </div>
+  </div>
+</section>
+
+<!-- Galería -->
+<section class="section" id="galeria" style="background:var(--navy-2);padding-top:90px">
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="kick">@mrd_americancampana</span>
+      <h2>Del feed al placard</h2>
+      <p>Así se ve MRD por dentro. Seguinos en Instagram para ver lo nuevo, ofertas y mucho contenido.</p>
+    </div>
+    <div class="gallery">
+      <div class="gitem tall reveal"><img src="assets/instagram/post-3.jpg" alt="Conjunto deportivo" loading="lazy"><div class="ov">🛍️ Conjuntos deportivos</div></div>
+      <div class="gitem reveal" data-d="1"><img src="assets/instagram/post-6.jpg" alt="Campera roja" loading="lazy"><div class="ov">🧥 Camperas puffer</div></div>
+      <div class="gitem reveal" data-d="2"><img src="assets/instagram/post-1.jpg" alt="Camperas importadas" loading="lazy"><div class="ov">🇺🇸 Importadas</div></div>
+      <div class="gitem tall reveal" data-d="1"><img src="assets/instagram/post-5.jpg" alt="Campera beige" loading="lazy"><div class="ov">✨ Estilo urbano</div></div>
+      <div class="gitem reveal" data-d="2"><img src="assets/instagram/post-4.jpg" alt="Pantalones de nieve" loading="lazy"><div class="ov">❄️ Ropa de nieve</div></div>
+      <div class="gitem reveal" data-d="3"><img src="assets/instagram/post-11.jpg" alt="Remeras NFL" loading="lazy"><div class="ov">👕 Remeras USA</div></div>
+      <div class="gitem reveal" data-d="2"><img src="assets/instagram/post-7.jpg" alt="Local MRD" loading="lazy"><div class="ov">🏬 Nuestro local</div></div>
+      <div class="gitem reveal" data-d="3"><img src="assets/instagram/post-9.jpg" alt="Ofertas MRD" loading="lazy"><div class="ov">🔥 Ofertas</div></div>
+    </div>
+    <div style="text-align:center;margin-top:40px" class="reveal">
+      <a href="https://instagram.com/mrd_americancampana" target="_blank" rel="noopener" class="btn btn-ghost">📸 Seguinos en Instagram</a>
+    </div>
+  </div>
+</section>
+
+<!-- Sobre / Local -->
+<section class="section" id="local">
+  <div class="wrap about">
+    <div class="about-imgs reveal">
+      <span class="press-tag">📺 Salimos en TN</span>
+      <img class="main" src="assets/instagram/post-2.jpg" alt="Local MRD American - 25 de Mayo 1008 Campana" loading="lazy">
+      <img class="press" src="assets/instagram/post-8.jpg" alt="MRD en los medios" loading="lazy">
+    </div>
+    <div class="about-copy reveal" data-d="1">
+      <span class="head kick" style="display:block;margin-bottom:12px">Quiénes somos</span>
+      <h2>Más de 3 años vistiendo Campana y Zárate</h2>
+      <p>En MRD American nos especializamos en <b style="color:var(--ink)">ropa importada y original</b>: camperas, ropa de nieve, hoodies y pantalones de las mejores marcas. Lo que empezó como un sueño hoy es un local que creció hasta mudarse a <b style="color:var(--ink)">25 de Mayo 1008, Campana</b> — y que hasta salió en la tele.</p>
+      <p>Atención de verdad, precios al alcance y la posibilidad de comprar en el local o por internet con envíos a todo el país. Si buscás marca, calidad y onda, este es tu lugar.</p>
+      <div class="pills">
+        <span class="pill">Ropa importada</span>
+        <span class="pill">100% original</span>
+        <span class="pill">Snow clothing</span>
+        <span class="pill">Camperas & hoodies</span>
+        <span class="pill">Envíos al país</span>
+        <span class="pill">Campana · Zárate</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Métricas -->
+<section class="metrics section" style="padding:64px 0">
+  <div class="wrap">
+    <div class="metric reveal"><b class="count" data-to="23700" data-suffix="+">0</b><span>Seguidores en IG</span></div>
+    <div class="metric reveal" data-d="1"><b class="count" data-to="3" data-prefix="+">0</b><span>Años en el rubro</span></div>
+    <div class="metric reveal" data-d="2"><b class="count" data-to="30" data-suffix="%">0</b><span>OFF en efectivo</span></div>
+    <div class="metric reveal" data-d="3"><b class="count" data-to="2">0</b><span>Ciudades · Campana y Zárate</span></div>
+  </div>
+</section>
+
+<!-- Contacto / Local -->
+<section class="section" id="contacto">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="kick">Estamos para ayudarte</span>
+      <h2>Visitanos o escribinos</h2>
+    </div>
+    <div class="contact">
+      <div class="contact-info reveal">
+        <div class="row">
+          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><b>Nuestro local</b><span>25 de Mayo 1008, Campana, Buenos Aires</span></div>
+        </div>
+        <div class="row">
+          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round"/></svg></div>
+          <div><b>Horarios</b><span>Lunes a Sábado · <i style="color:var(--gold-2)">(horario a confirmar)</i></span></div>
+        </div>
+        <div class="row">
+          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.523 5.276l-.999 3.648 3.965-1.223z"/></svg></div>
+          <div><b>WhatsApp</b><span><a href="#" class="js-wsp">Escribinos directo →</a> <i style="color:var(--gold-2)">(número a confirmar)</i></span></div>
+        </div>
+        <div class="row">
+          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></div>
+          <div><b>Instagram</b><span><a href="https://instagram.com/mrd_americancampana" target="_blank" rel="noopener">@mrd_americancampana</a></span></div>
+        </div>
+        <div class="socials">
+          <a href="https://instagram.com/mrd_americancampana" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a>
+          <a href="https://mrdamerican.me" target="_blank" rel="noopener" aria-label="Tienda"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9h18M9 13h6"/></svg></a>
+          <a href="#" class="js-wsp" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.523 5.276l-.999 3.648 3.965-1.223z"/></svg></a>
+        </div>
+        <div class="map">
+          <iframe src="https://maps.google.com/maps?q=25%20de%20Mayo%201008%2C%20Campana%2C%20Buenos%20Aires&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" title="Mapa MRD American"></iframe>
+        </div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=25+de+Mayo+1008+Campana+Buenos+Aires" target="_blank" rel="noopener">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Cómo llegar · Ver en Google Maps →
+        </a>
+      </div>
+
+      <form class="form reveal" data-d="1" id="contactForm">
+        <h3>Mandanos un mensaje</h3>
+        <p>Completá y te respondemos al toque por WhatsApp.</p>
+        <div class="field"><label>Tu nombre</label><input type="text" id="cf-name" placeholder="Cómo te llamás" required></div>
+        <div class="field"><label>Qué buscás</label><input type="text" id="cf-prod" placeholder="Ej: campera talle L, pantalón de nieve..."></div>
+        <div class="field"><label>Mensaje</label><textarea id="cf-msg" placeholder="Contanos qué necesitás 👕"></textarea></div>
+        <button type="submit" class="btn btn-wa" style="width:100%;justify-content:center">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.523 5.276l-.999 3.648 3.965-1.223z"/></svg>
+          Enviar por WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#inicio" class="brand"><img src="assets/logo-mrd.png" alt="MRD American"></a>
+        <p>Ropa importada y original en Campana y Zárate. Las mejores marcas, al mejor precio, con envíos a todo el país.</p>
+      </div>
+      <div>
+        <h4>Tienda</h4>
+        <a href="https://mrdamerican.me" target="_blank" rel="noopener">Tienda online</a>
+        <a href="#productos">Productos destacados</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#galeria">Galería</a>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <a href="https://instagram.com/mrd_americancampana" target="_blank" rel="noopener">Instagram</a>
+        <a href="#" class="js-wsp">WhatsApp</a>
+        <a href="#local">25 de Mayo 1008, Campana</a>
+        <a href="#contacto">Mandanos un mensaje</a>
+      </div>
+    </div>
+    <div class="copy">© <span id="year"></span> <b>MRD American</b> — Ropa importada y original · Campana · Zárate. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="#" class="fab js-wsp" aria-label="WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.523 5.276l-.999 3.648 3.965-1.223zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+</a>
+
+<script>
+  /* ========= CONFIG: editá estos datos ========= */
+  const WHATSAPP = "5491100000000"; // ⚠️ REEMPLAZAR por el WhatsApp real de MRD (ej: 54 9 3489 XXXXXX → 5493489XXXXXX)
+  const WSP_MSG  = "¡Hola MRD American! 👋 Vengo de la web y quiero hacer una consulta.";
+
+  /* ========= Productos (datos reales de mrdamerican.me) ========= */
+  const PRODUCTS = [
+    {n:"Campera Rosada L", p:50000, img:"campera-rosada-l.webp", url:"https://mrdamerican.me/productos/campera-rosada-l/", stock:true},
+    {n:"Pantalón Impermeable de Nieve", p:65000, img:"pantalo-impermeable-de-nieve.webp", url:"https://mrdamerican.me/productos/pantalo-impermeable-de-nieve/", stock:true},
+    {n:"Campera Guess S", p:75000, img:"campera-guess-s.webp", url:"https://mrdamerican.me/productos/campera-guess-s/", stock:true},
+    {n:"Campera Le Coq Sportif M", p:70000, img:"campera-le-coq-sportif.webp", url:"https://mrdamerican.me/productos/campera-le-coq-sportif/", stock:false},
+    {n:"Campera para la Nieve M", p:56000, img:"campera-para-la-nieve.webp", url:"https://mrdamerican.me/productos/campera-para-la-nieve/", stock:false},
+    {n:"Campera Neo Preno XL", p:58000, img:"campera-neo-preno-xl.webp", url:"https://mrdamerican.me/productos/campera-neo-preno-xl/", stock:false},
+    {n:"Pantalón Reebok Impermeable M", p:65000, img:"pantalon-reebok-impermeable.webp", url:"https://mrdamerican.me/productos/pantalon-reebok-impermeable/", stock:false},
+    {n:"Pantalón Camuflado de Nieve L", p:65000, img:"pantalon-camuflado-de-nieve-talle-l.webp", url:"https://mrdamerican.me/productos/pantalon-camuflado-de-nieve-talle-l/", stock:false},
+  ];
+  const fmt = n => "$" + n.toLocaleString("es-AR");
+  const prodsEl = document.getElementById("prods");
+  PRODUCTS.forEach((p,i) => {
+    const cash = Math.round(p.p*0.7);
+    const d = (i%4)+0;
+    const el = document.createElement("div");
+    el.className = "prod reveal";
+    el.setAttribute("data-d", d);
+    el.innerHTML = `
+      <div class="prod-img">
+        <span class="badge badge-off">30% OFF</span>
+        <span class="badge ${p.stock?'badge-stock':'badge-out'}">${p.stock?'Disponible':'Agotado'}</span>
+        <img src="assets/productos/${p.img}" alt="${p.n}" loading="lazy">
+      </div>
+      <div class="prod-body">
+        <h3>${p.n}</h3>
+        <div class="price"><span class="now">${fmt(cash)}</span><span class="was">${fmt(p.p)}</span></div>
+        <div class="cash">💵 Efectivo/transf. · 💳 ${fmt(p.p)} en 3 cuotas</div>
+        <div class="buy">${p.stock
+          ? `<a class="av" href="${p.url}" target="_blank" rel="noopener">Comprar ahora</a>`
+          : `<a class="ag js-wsp-prod" data-prod="${p.n}" href="#">Consultar stock</a>`}</div>
+      </div>`;
+    prodsEl.appendChild(el);
+  });
+
+  /* ========= WhatsApp links ========= */
+  function waLink(msg){ return `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg||WSP_MSG)}`; }
+  document.querySelectorAll(".js-wsp").forEach(a=>{ a.href = waLink(); a.target="_blank"; a.rel="noopener"; });
+  document.querySelectorAll(".js-wsp-prod").forEach(a=>{
+    a.href = waLink(`¡Hola MRD! 👋 Quiero consultar stock de: ${a.dataset.prod}`);
+    a.target="_blank"; a.rel="noopener";
+  });
+
+  /* ========= Form -> WhatsApp ========= */
+  document.getElementById("contactForm").addEventListener("submit", e=>{
+    e.preventDefault();
+    const n = document.getElementById("cf-name").value.trim();
+    const pr = document.getElementById("cf-prod").value.trim();
+    const m = document.getElementById("cf-msg").value.trim();
+    let msg = `¡Hola MRD American! 👋`;
+    if(n) msg += ` Soy ${n}.`;
+    if(pr) msg += ` Estoy buscando: ${pr}.`;
+    if(m) msg += ` ${m}`;
+    window.open(waLink(msg), "_blank");
+  });
+
+  /* ========= Nav scroll ========= */
+  const nav = document.getElementById("nav");
+  addEventListener("scroll", ()=> nav.classList.toggle("scrolled", scrollY>30));
+  /* Mobile menu */
+  const toggle = document.getElementById("toggle"), links = document.getElementById("navlinks");
+  toggle.addEventListener("click", ()=> links.classList.toggle("open"));
+  links.querySelectorAll("a").forEach(a=> a.addEventListener("click", ()=> links.classList.remove("open")));
+
+  /* ========= Reveal on scroll ========= */
+  const io = new IntersectionObserver((es)=>{
+    es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target);} });
+  },{threshold:.12, rootMargin:"0px 0px -40px 0px"});
+  const observeReveals = ()=> document.querySelectorAll(".reveal:not(.in)").forEach(el=>io.observe(el));
+  observeReveals();
+
+  /* ========= Counters ========= */
+  const cio = new IntersectionObserver((es)=>{
+    es.forEach(en=>{
+      if(!en.isIntersecting) return;
+      const el = en.target, to = +el.dataset.to, pre = el.dataset.prefix||"", suf = el.dataset.suffix||"";
+      let cur = 0; const step = to/60;
+      const tick = ()=>{ cur += step; if(cur>=to){ el.textContent = pre+to.toLocaleString("es-AR")+suf; }
+        else { el.textContent = pre+Math.floor(cur).toLocaleString("es-AR")+suf; requestAnimationFrame(tick);} };
+      tick(); cio.unobserve(el);
+    });
+  },{threshold:.5});
+  document.querySelectorAll(".count").forEach(el=>cio.observe(el));
+
+  /* ========= Parallax hero glow ========= */
+  const hero = document.querySelector(".hero");
+  addEventListener("scroll", ()=>{ const y=scrollY; if(y<800 && hero) hero.style.backgroundPositionY = (y*.3)+"px"; });
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
